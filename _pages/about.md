@@ -13,7 +13,7 @@ I am currently Professor and Chair of Robotics and AI at the Department of Engin
 
 I was a Lecturer (Assistant Professor) at the Department of Computer Science, the University of Liverpool, from 2018 to 2021, and was Director for the smARTLab at the Department. Prior to that, I was a Postdoctoral Research Fellow at Harvard University from 2017 to 2018, and at the University of Leeds from 2016 to 2017. I received the PhD degree in Robotics from King's College London, in 2016. I was a Visiting Scientist at the Computer Science and Artificial Intelligence Laboratory (CSAIL), MIT, in 2016. I am a Fellow of the Higher Education Academy (FHEA).
 
-I am an [UKRI EPSRC Open Fellow](https://www.kcl.ac.uk/news/prestigious-research-fellowship-awarded-to-kings-engineer-to-unlock-the-power-of-tactile-robotics), [Turing Open Source AI Fellow](https://ai.gov.uk/blogs/meet-our-new-open-source-ai-fellows/), and a [Hi! Paris International Visting Chair](https://hi-paris.fr/2026/04/11-international-visiting-chairs-join-hi-paris-in-2026/).
+I am an [UKRI EPSRC Open Fellow](https://www.kcl.ac.uk/news/prestigious-research-fellowship-awarded-to-kings-engineer-to-unlock-the-power-of-tactile-robotics), [Turing Open Source AI Fellow](https://ai.gov.uk/blogs/meet-our-new-open-source-ai-fellows/), and a [Hi! Paris International Visting Chair](https://hi-paris.fr/2026/04/11-international-visiting-chairs-join-hi-paris-in-2026/). I also serve as an advisor to [Adexis](https://adexis.ai/).
 
 ## Contact
 Email: shan.luo at kcl.ac.uk  
