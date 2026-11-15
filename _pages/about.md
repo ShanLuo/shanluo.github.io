@@ -44,6 +44,7 @@ New PhD students will be enrolled at the University of Oxford. Prospective appli
 <!---* [Visiting Research Studentships](https://www.kcl.ac.uk/study/postgraduate-research/visiting-research-students)--->
 
 ## [News](/news/)
+*  Nov 2026: DexRemo was accepted to the IEEE Transactions on Robotics, congratulations to Liman, Hanyang, Jihong and the team! [[paper link]](https://arxiv.org/pdf/2611.15981) [[website]](https://dexremo.github.io/)
 *  Oct 2026: I will join the Department of Computer Science of the University of Oxford.
 *  Oct 2026: Check out the podcast I had with Core Matter! [[YouTube video]](https://read.corematter.com/p/what-happens-when-a-robot-needs-new)
 *  Oct 2026: Check out the podcast I had with Human Stories Behind the Robot, UK-RAS Network! [[YouTube video]](https://humanstoriesbehindtherobot.buzzsprout.com/2617688/episodes/19796523-the-human-doubt-behind-intelligent-robots)
