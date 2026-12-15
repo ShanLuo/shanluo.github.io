@@ -15,7 +15,7 @@ Prior to joining Oxford, I was Professor and Chair of Robotics and AI at the Dep
 I am an [UKRI EPSRC Open Fellow](https://www.kcl.ac.uk/news/prestigious-research-fellowship-awarded-to-kings-engineer-to-unlock-the-power-of-tactile-robotics), [Turing Open Source AI Fellow](https://ai.gov.uk/blogs/meet-our-new-open-source-ai-fellows/), and a [Hi! Paris International Visting Chair](https://hi-paris.fr/2026/04/11-international-visiting-chairs-join-hi-paris-in-2026/). I also serve as an advisor to [Adexis](https://adexis.ai/).
 
 ## Contact
-Email: shan.luo at kcl.ac.uk  
+Email: shan.luo at cs.ox.ac.uk  
 
 ## Openings
 <!---* PhD Opening: [EPSRC Industrial Doctoral Landscape Award (IDLA) Studentship in Robotics and AI](https://www.kcl.ac.uk/study-legacy/funding/epsrc-industrial-doctoral-landscape-award-idla-studentship-in-robotics-and-ai) Closing date: 15 April 2025.--->
