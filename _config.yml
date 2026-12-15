@@ -84,12 +84,12 @@ google_analytics: UA-138327029-1
 author:
   name             : "Shan Luo"
   avatar           : "profile.png"
-  bio              : "An enthusiastic robotics researcher at King's College London"
-  location         : "London, UK"
-  employer         : "King's College London"
+  bio              : "An enthusiastic robotics researcher at University of Oxford"
+  location         : "Oxford, UK"
+  employer         : "University of Oxford"
   #pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   googlescholar    : "https://scholar.google.co.uk/citations?user=ArnkrbwAAAAJ&hl=en"
-  email            : shan.luo@kcl.ac.uk
+  email            : shan.luo@cs.ox.ac.uk
   #researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
   uri              :
   bitbucket        :
