@@ -43,6 +43,7 @@ New PhD students will be enrolled at the University of Oxford. Prospective appli
 <!---* [Visiting Research Studentships](https://www.kcl.ac.uk/study/postgraduate-research/visiting-research-students)--->
 
 ## [News](/news/)
+*  Dec 2026: Our Adaptive Parametric Activation (APA) has been accepted to IEEE Transactions on Pattern Analysis and Machine Intelligence (T-PAMI), congratulations to Kostas and the team! [[paper link]](https://arxiv.org/abs/2407.08567)
 *  Nov 2026: DexRemo was accepted to the IEEE Transactions on Robotics, congratulations to Liman, Hanyang, Jihong and the team! [[paper link]](https://arxiv.org/pdf/2611.15981) [[website]](https://dexremo.github.io/)
 *  Oct 2026: I will join the Department of Computer Science of the University of Oxford.
 *  Oct 2026: Check out the podcast I had with Core Matter! [[YouTube video]](https://read.corematter.com/p/what-happens-when-a-robot-needs-new)
